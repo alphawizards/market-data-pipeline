@@ -1,6 +1,7 @@
 """Structured JSON logging for the pipeline."""
 
 import logging
+import os
 import sys
 from datetime import datetime
 from typing import Any, Dict, Optional
@@ -62,7 +63,7 @@ def get_logger(
         logger.addHandler(handler)
         logger.addFilter(_context_filter)
 
-    log_level = level or getattr(settings, "log_level", "INFO")
+    log_level = level or os.environ.get("LOG_LEVEL", "INFO")
     logger.setLevel(getattr(logging, log_level.upper(), logging.INFO))
 
     return logger

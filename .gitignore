@@ -149,3 +149,9 @@ Thumbs.db
 # Lambda
 *.zip
 .awseli/
+lambda_build/
+
+# Debug/temp artifacts
+globalx_a300.html
+response.json
+scripts/_*.py

@@ -1,0 +1,504 @@
+ticker,name,asset_type,exchange,country,sector,industry
+A,Agilent Technologies,stock,NYSE,US,Health Care,Life Sciences Tools & Services
+AAPL,Apple Inc.,stock,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals"
+ABBV,AbbVie,stock,NYSE,US,Health Care,Biotechnology
+ABNB,Airbnb,stock,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
+ABT,Abbott Laboratories,stock,NYSE,US,Health Care,Health Care Equipment
+ACGL,Arch Capital Group,stock,NYSE,US,Financials,Property & Casualty Insurance
+ACN,Accenture,stock,NYSE,US,Information Technology,IT Consulting & Other Services
+ADBE,Adobe Inc.,stock,NYSE,US,Information Technology,Application Software
+ADI,Analog Devices,stock,NYSE,US,Information Technology,Semiconductors
+ADM,Archer Daniels Midland,stock,NYSE,US,Consumer Staples,Agricultural Products & Services
+ADP,Automatic Data Processing,stock,NYSE,US,Industrials,Human Resource & Employment Services
+ADSK,Autodesk,stock,NYSE,US,Information Technology,Application Software
+AEE,Ameren,stock,NYSE,US,Utilities,Multi-Utilities
+AEP,American Electric Power,stock,NYSE,US,Utilities,Electric Utilities
+AES,AES Corporation,stock,NYSE,US,Utilities,Independent Power Producers & Energy Traders
+AFL,Aflac,stock,NYSE,US,Financials,Life & Health Insurance
+AIG,American International Group,stock,NYSE,US,Financials,Multi-line Insurance
+AIZ,Assurant,stock,NYSE,US,Financials,Multi-line Insurance
+AJG,Arthur J. Gallagher & Co.,stock,NYSE,US,Financials,Insurance Brokers
+AKAM,Akamai Technologies,stock,NYSE,US,Information Technology,Internet Services & Infrastructure
+ALB,Albemarle Corporation,stock,NYSE,US,Materials,Specialty Chemicals
+ALGN,Align Technology,stock,NYSE,US,Health Care,Health Care Supplies
+ALL,Allstate,stock,NYSE,US,Financials,Property & Casualty Insurance
+ALLE,Allegion,stock,NYSE,US,Industrials,Building Products
+AMAT,Applied Materials,stock,NYSE,US,Information Technology,Semiconductor Materials & Equipment
+AMCR,Amcor,stock,NYSE,US,Materials,Paper & Plastic Packaging Products & Materials
+AMD,Advanced Micro Devices,stock,NYSE,US,Information Technology,Semiconductors
+AME,Ametek,stock,NYSE,US,Industrials,Electrical Components & Equipment
+AMGN,Amgen,stock,NYSE,US,Health Care,Biotechnology
+AMP,Ameriprise Financial,stock,NYSE,US,Financials,Asset Management & Custody Banks
+AMT,American Tower,stock,NYSE,US,Real Estate,Telecom Tower REITs
+AMZN,Amazon,stock,NYSE,US,Consumer Discretionary,Broadline Retail
+ANET,Arista Networks,stock,NYSE,US,Information Technology,Communications Equipment
+AON,Aon plc,stock,NYSE,US,Financials,Insurance Brokers
+AOS,A. O. Smith,stock,NYSE,US,Industrials,Building Products
+APA,APA Corporation,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+APD,Air Products,stock,NYSE,US,Materials,Industrial Gases
+APH,Amphenol,stock,NYSE,US,Information Technology,Electronic Components
+APO,Apollo Global Management,stock,NYSE,US,Financials,Asset Management & Custody Banks
+APP,AppLovin,stock,NYSE,US,Information Technology,Application Software
+APTV,Aptiv,stock,NYSE,US,Consumer Discretionary,Automotive Parts & Equipment
+ARE,Alexandria Real Estate Equities,stock,NYSE,US,Real Estate,Office REITs
+ARES,Ares Management,stock,NYSE,US,Financials,Asset Management & Custody Banks
+ATO,Atmos Energy,stock,NYSE,US,Utilities,Gas Utilities
+AVB,AvalonBay Communities,stock,NYSE,US,Real Estate,Multi-Family Residential REITs
+AVGO,Broadcom,stock,NYSE,US,Information Technology,Semiconductors
+AVY,Avery Dennison,stock,NYSE,US,Materials,Paper & Plastic Packaging Products & Materials
+AWK,American Water Works,stock,NYSE,US,Utilities,Water Utilities
+AXON,Axon Enterprise,stock,NYSE,US,Industrials,Aerospace & Defense
+AXP,American Express,stock,NYSE,US,Financials,Consumer Finance
+AZO,AutoZone,stock,NYSE,US,Consumer Discretionary,Automotive Retail
+BA,Boeing,stock,NYSE,US,Industrials,Aerospace & Defense
+BAC,Bank of America,stock,NYSE,US,Financials,Diversified Banks
+BALL,Ball Corporation,stock,NYSE,US,Materials,"Metal, Glass & Plastic Containers"
+BAX,Baxter International,stock,NYSE,US,Health Care,Health Care Equipment
+BBY,Best Buy,stock,NYSE,US,Consumer Discretionary,Computer & Electronics Retail
+BDX,Becton Dickinson,stock,NYSE,US,Health Care,Health Care Equipment
+BEN,Franklin Resources,stock,NYSE,US,Financials,Asset Management & Custody Banks
+BF-B,Brown–Forman,stock,NYSE,US,Consumer Staples,Distillers & Vintners
+BG,Bunge Global,stock,NYSE,US,Consumer Staples,Agricultural Products & Services
+BIIB,Biogen,stock,NYSE,US,Health Care,Biotechnology
+BK,BNY Mellon,stock,NYSE,US,Financials,Asset Management & Custody Banks
+BKNG,Booking Holdings,stock,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
+BKR,Baker Hughes,stock,NYSE,US,Energy,Oil & Gas Equipment & Services
+BLDR,Builders FirstSource,stock,NYSE,US,Industrials,Building Products
+BLK,BlackRock,stock,NYSE,US,Financials,Asset Management & Custody Banks
+BMY,Bristol Myers Squibb,stock,NYSE,US,Health Care,Pharmaceuticals
+BR,Broadridge Financial Solutions,stock,NYSE,US,Industrials,Data Processing & Outsourced Services
+BRK-B,Berkshire Hathaway,stock,NYSE,US,Financials,Multi-Sector Holdings
+BRO,Brown & Brown,stock,NYSE,US,Financials,Insurance Brokers
+BSX,Boston Scientific,stock,NYSE,US,Health Care,Health Care Equipment
+BX,Blackstone Inc.,stock,NYSE,US,Financials,Asset Management & Custody Banks
+BXP,"BXP, Inc.",stock,NYSE,US,Real Estate,Office REITs
+C,Citigroup,stock,NYSE,US,Financials,Diversified Banks
+CAG,Conagra Brands,stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+CAH,Cardinal Health,stock,NYSE,US,Health Care,Health Care Distributors
+CARR,Carrier Global,stock,NYSE,US,Industrials,Building Products
+CAT,Caterpillar Inc.,stock,NYSE,US,Industrials,Construction Machinery & Heavy Transportation Equipment
+CB,Chubb Limited,stock,NYSE,US,Financials,Property & Casualty Insurance
+CBOE,Cboe Global Markets,stock,NYSE,US,Financials,Financial Exchanges & Data
+CBRE,CBRE Group,stock,NYSE,US,Real Estate,Real Estate Services
+CCI,Crown Castle,stock,NYSE,US,Real Estate,Telecom Tower REITs
+CCL,Carnival,stock,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
+CDNS,Cadence Design Systems,stock,NYSE,US,Information Technology,Application Software
+CDW,CDW Corporation,stock,NYSE,US,Information Technology,Technology Distributors
+CEG,Constellation Energy,stock,NYSE,US,Utilities,Electric Utilities
+CF,CF Industries,stock,NYSE,US,Materials,Fertilizers & Agricultural Chemicals
+CFG,Citizens Financial Group,stock,NYSE,US,Financials,Regional Banks
+CHD,Church & Dwight,stock,NYSE,US,Consumer Staples,Household Products
+CHRW,C.H. Robinson,stock,NYSE,US,Industrials,Air Freight & Logistics
+CHTR,Charter Communications,stock,NYSE,US,Communication Services,Cable & Satellite
+CI,Cigna,stock,NYSE,US,Health Care,Health Care Services
+CINF,Cincinnati Financial,stock,NYSE,US,Financials,Property & Casualty Insurance
+CL,Colgate-Palmolive,stock,NYSE,US,Consumer Staples,Household Products
+CLX,Clorox,stock,NYSE,US,Consumer Staples,Household Products
+CMCSA,Comcast,stock,NYSE,US,Communication Services,Cable & Satellite
+CME,CME Group,stock,NYSE,US,Financials,Financial Exchanges & Data
+CMG,Chipotle Mexican Grill,stock,NYSE,US,Consumer Discretionary,Restaurants
+CMI,Cummins,stock,NYSE,US,Industrials,Construction Machinery & Heavy Transportation Equipment
+CMS,CMS Energy,stock,NYSE,US,Utilities,Multi-Utilities
+CNC,Centene Corporation,stock,NYSE,US,Health Care,Managed Health Care
+CNP,CenterPoint Energy,stock,NYSE,US,Utilities,Multi-Utilities
+COF,Capital One,stock,NYSE,US,Financials,Consumer Finance
+COIN,Coinbase,stock,NYSE,US,Financials,Financial Exchanges & Data
+COO,Cooper Companies (The),stock,NYSE,US,Health Care,Health Care Supplies
+COP,ConocoPhillips,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+COR,Cencora,stock,NYSE,US,Health Care,Health Care Distributors
+COST,Costco,stock,NYSE,US,Consumer Staples,Consumer Staples Merchandise Retail
+CPAY,Corpay,stock,NYSE,US,Financials,Transaction & Payment Processing Services
+CPB,Campbell's Company (The),stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+CPRT,Copart,stock,NYSE,US,Industrials,Diversified Support Services
+CPT,Camden Property Trust,stock,NYSE,US,Real Estate,Multi-Family Residential REITs
+CRH,CRH plc,stock,NYSE,US,Materials,Construction Materials
+CRL,Charles River Laboratories,stock,NYSE,US,Health Care,Life Sciences Tools & Services
+CRM,Salesforce,stock,NYSE,US,Information Technology,Application Software
+CRWD,CrowdStrike,stock,NYSE,US,Information Technology,Systems Software
+CSCO,Cisco,stock,NYSE,US,Information Technology,Communications Equipment
+CSGP,CoStar Group,stock,NYSE,US,Real Estate,Real Estate Services
+CSX,CSX Corporation,stock,NYSE,US,Industrials,Rail Transportation
+CTAS,Cintas,stock,NYSE,US,Industrials,Diversified Support Services
+CTRA,Coterra,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+CTSH,Cognizant,stock,NYSE,US,Information Technology,IT Consulting & Other Services
+CTVA,Corteva,stock,NYSE,US,Materials,Fertilizers & Agricultural Chemicals
+CVNA,Carvana,stock,NYSE,US,Consumer Discretionary,Automotive Retail
+CVS,CVS Health,stock,NYSE,US,Health Care,Health Care Services
+CVX,Chevron Corporation,stock,NYSE,US,Energy,Integrated Oil & Gas
+D,Dominion Energy,stock,NYSE,US,Utilities,Multi-Utilities
+DAL,Delta Air Lines,stock,NYSE,US,Industrials,Passenger Airlines
+DASH,DoorDash,stock,NYSE,US,Consumer Discretionary,Specialized Consumer Services
+DAY,Dayforce,stock,NYSE,US,Industrials,Human Resource & Employment Services
+DD,DuPont,stock,NYSE,US,Materials,Specialty Chemicals
+DDOG,Datadog,stock,NYSE,US,Information Technology,Application Software
+DE,Deere & Company,stock,NYSE,US,Industrials,Agricultural & Farm Machinery
+DECK,Deckers Brands,stock,NYSE,US,Consumer Discretionary,Footwear
+DELL,Dell Technologies,stock,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals"
+DG,Dollar General,stock,NYSE,US,Consumer Staples,Consumer Staples Merchandise Retail
+DGX,Quest Diagnostics,stock,NYSE,US,Health Care,Health Care Services
+DHI,D. R. Horton,stock,NYSE,US,Consumer Discretionary,Homebuilding
+DHR,Danaher Corporation,stock,NYSE,US,Health Care,Life Sciences Tools & Services
+DIS,Walt Disney Company (The),stock,NYSE,US,Communication Services,Movies & Entertainment
+DLR,Digital Realty,stock,NYSE,US,Real Estate,Data Center REITs
+DLTR,Dollar Tree,stock,NYSE,US,Consumer Staples,Consumer Staples Merchandise Retail
+DOC,Healthpeak Properties,stock,NYSE,US,Real Estate,Health Care REITs
+DOV,Dover Corporation,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+DOW,Dow Inc.,stock,NYSE,US,Materials,Commodity Chemicals
+DPZ,Domino's,stock,NYSE,US,Consumer Discretionary,Restaurants
+DRI,Darden Restaurants,stock,NYSE,US,Consumer Discretionary,Restaurants
+DTE,DTE Energy,stock,NYSE,US,Utilities,Multi-Utilities
+DUK,Duke Energy,stock,NYSE,US,Utilities,Electric Utilities
+DVA,DaVita,stock,NYSE,US,Health Care,Health Care Services
+DVN,Devon Energy,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+DXCM,Dexcom,stock,NYSE,US,Health Care,Health Care Equipment
+EA,Electronic Arts,stock,NYSE,US,Communication Services,Interactive Home Entertainment
+EBAY,eBay Inc.,stock,NYSE,US,Consumer Discretionary,Broadline Retail
+ECL,Ecolab,stock,NYSE,US,Materials,Specialty Chemicals
+ED,Consolidated Edison,stock,NYSE,US,Utilities,Multi-Utilities
+EFX,Equifax,stock,NYSE,US,Industrials,Research & Consulting Services
+EG,Everest Group,stock,NYSE,US,Financials,Reinsurance
+EIX,Edison International,stock,NYSE,US,Utilities,Electric Utilities
+EL,Estée Lauder Companies (The),stock,NYSE,US,Consumer Staples,Personal Care Products
+ELV,Elevance Health,stock,NYSE,US,Health Care,Managed Health Care
+EME,Emcor,stock,NYSE,US,Industrials,Construction & Engineering
+EMR,Emerson Electric,stock,NYSE,US,Industrials,Electrical Components & Equipment
+EOG,EOG Resources,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+EPAM,EPAM Systems,stock,NYSE,US,Information Technology,IT Consulting & Other Services
+EQIX,Equinix,stock,NYSE,US,Real Estate,Data Center REITs
+EQR,Equity Residential,stock,NYSE,US,Real Estate,Multi-Family Residential REITs
+EQT,EQT Corporation,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+ERIE,Erie Indemnity,stock,NYSE,US,Financials,Insurance Brokers
+ES,Eversource Energy,stock,NYSE,US,Utilities,Electric Utilities
+ESS,Essex Property Trust,stock,NYSE,US,Real Estate,Multi-Family Residential REITs
+ETN,Eaton Corporation,stock,NYSE,US,Industrials,Electrical Components & Equipment
+ETR,Entergy,stock,NYSE,US,Utilities,Electric Utilities
+EVRG,Evergy,stock,NYSE,US,Utilities,Electric Utilities
+EW,Edwards Lifesciences,stock,NYSE,US,Health Care,Health Care Equipment
+EXC,Exelon,stock,NYSE,US,Utilities,Electric Utilities
+EXE,Expand Energy,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+EXPD,Expeditors International,stock,NYSE,US,Industrials,Air Freight & Logistics
+EXPE,Expedia Group,stock,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
+EXR,Extra Space Storage,stock,NYSE,US,Real Estate,Self-Storage REITs
+F,Ford Motor Company,stock,NYSE,US,Consumer Discretionary,Automobile Manufacturers
+FANG,Diamondback Energy,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+FAST,Fastenal,stock,NYSE,US,Industrials,Trading Companies & Distributors
+FCX,Freeport-McMoRan,stock,NYSE,US,Materials,Copper
+FDS,FactSet,stock,NYSE,US,Financials,Financial Exchanges & Data
+FDX,FedEx,stock,NYSE,US,Industrials,Air Freight & Logistics
+FE,FirstEnergy,stock,NYSE,US,Utilities,Electric Utilities
+FFIV,"F5, Inc.",stock,NYSE,US,Information Technology,Communications Equipment
+FICO,Fair Isaac,stock,NYSE,US,Information Technology,Application Software
+FIS,Fidelity National Information Services,stock,NYSE,US,Financials,Transaction & Payment Processing Services
+FISV,Fiserv,stock,NYSE,US,Financials,Transaction & Payment Processing Services
+FITB,Fifth Third Bancorp,stock,NYSE,US,Financials,Regional Banks
+FIX,Comfort Systems USA,stock,NYSE,US,Industrials,Construction & Engineering
+FOX,Fox Corporation (Class B),stock,NYSE,US,Communication Services,Broadcasting
+FOXA,Fox Corporation (Class A),stock,NYSE,US,Communication Services,Broadcasting
+FRT,Federal Realty Investment Trust,stock,NYSE,US,Real Estate,Retail REITs
+FSLR,First Solar,stock,NYSE,US,Information Technology,Semiconductors
+FTNT,Fortinet,stock,NYSE,US,Information Technology,Systems Software
+FTV,Fortive,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+GD,General Dynamics,stock,NYSE,US,Industrials,Aerospace & Defense
+GDDY,GoDaddy,stock,NYSE,US,Information Technology,Internet Services & Infrastructure
+GE,GE Aerospace,stock,NYSE,US,Industrials,Aerospace & Defense
+GEHC,GE HealthCare,stock,NYSE,US,Health Care,Health Care Equipment
+GEN,Gen Digital,stock,NYSE,US,Information Technology,Systems Software
+GEV,GE Vernova,stock,NYSE,US,Industrials,Heavy Electrical Equipment
+GILD,Gilead Sciences,stock,NYSE,US,Health Care,Biotechnology
+GIS,General Mills,stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+GL,Globe Life,stock,NYSE,US,Financials,Life & Health Insurance
+GLW,Corning Inc.,stock,NYSE,US,Information Technology,Electronic Components
+GM,General Motors,stock,NYSE,US,Consumer Discretionary,Automobile Manufacturers
+GNRC,Generac,stock,NYSE,US,Industrials,Electrical Components & Equipment
+GOOG,Alphabet Inc. (Class C),stock,NYSE,US,Communication Services,Interactive Media & Services
+GOOGL,Alphabet Inc. (Class A),stock,NYSE,US,Communication Services,Interactive Media & Services
+GPC,Genuine Parts Company,stock,NYSE,US,Consumer Discretionary,Distributors
+GPN,Global Payments,stock,NYSE,US,Financials,Transaction & Payment Processing Services
+GRMN,Garmin,stock,NYSE,US,Consumer Discretionary,Consumer Electronics
+GS,Goldman Sachs,stock,NYSE,US,Financials,Investment Banking & Brokerage
+GWW,W. W. Grainger,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+HAL,Halliburton,stock,NYSE,US,Energy,Oil & Gas Equipment & Services
+HAS,Hasbro,stock,NYSE,US,Consumer Discretionary,Leisure Products
+HBAN,Huntington Bancshares,stock,NYSE,US,Financials,Regional Banks
+HCA,HCA Healthcare,stock,NYSE,US,Health Care,Health Care Facilities
+HD,Home Depot (The),stock,NYSE,US,Consumer Discretionary,Home Improvement Retail
+HIG,Hartford (The),stock,NYSE,US,Financials,Property & Casualty Insurance
+HII,Huntington Ingalls Industries,stock,NYSE,US,Industrials,Aerospace & Defense
+HLT,Hilton Worldwide,stock,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
+HOLX,Hologic,stock,NYSE,US,Health Care,Health Care Equipment
+HON,Honeywell,stock,NYSE,US,Industrials,Industrial Conglomerates
+HOOD,Robinhood Markets,stock,NYSE,US,Financials,Investment Banking & Brokerage
+HPE,Hewlett Packard Enterprise,stock,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals"
+HPQ,HP Inc.,stock,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals"
+HRL,Hormel Foods,stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+HSIC,Henry Schein,stock,NYSE,US,Health Care,Health Care Distributors
+HST,Host Hotels & Resorts,stock,NYSE,US,Real Estate,Hotel & Resort REITs
+HSY,Hershey Company (The),stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+HUBB,Hubbell Incorporated,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+HUM,Humana,stock,NYSE,US,Health Care,Managed Health Care
+HWM,Howmet Aerospace,stock,NYSE,US,Industrials,Aerospace & Defense
+IBKR,Interactive Brokers,stock,NYSE,US,Financials,Investment Banking & Brokerage
+IBM,IBM,stock,NYSE,US,Information Technology,IT Consulting & Other Services
+ICE,Intercontinental Exchange,stock,NYSE,US,Financials,Financial Exchanges & Data
+IDXX,Idexx Laboratories,stock,NYSE,US,Health Care,Health Care Equipment
+IEX,IDEX Corporation,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+IFF,International Flavors & Fragrances,stock,NYSE,US,Materials,Specialty Chemicals
+INCY,Incyte,stock,NYSE,US,Health Care,Biotechnology
+INTC,Intel,stock,NYSE,US,Information Technology,Semiconductors
+INTU,Intuit,stock,NYSE,US,Information Technology,Application Software
+INVH,Invitation Homes,stock,NYSE,US,Real Estate,Single-Family Residential REITs
+IP,International Paper,stock,NYSE,US,Materials,Paper & Plastic Packaging Products & Materials
+IQV,IQVIA,stock,NYSE,US,Health Care,Life Sciences Tools & Services
+IR,Ingersoll Rand,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+IRM,Iron Mountain,stock,NYSE,US,Real Estate,Other Specialized REITs
+ISRG,Intuitive Surgical,stock,NYSE,US,Health Care,Health Care Equipment
+IT,Gartner,stock,NYSE,US,Information Technology,IT Consulting & Other Services
+ITW,Illinois Tool Works,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+IVZ,Invesco,stock,NYSE,US,Financials,Asset Management & Custody Banks
+J,Jacobs Solutions,stock,NYSE,US,Industrials,Construction & Engineering
+JBHT,J.B. Hunt,stock,NYSE,US,Industrials,Cargo Ground Transportation
+JBL,Jabil,stock,NYSE,US,Information Technology,Electronic Manufacturing Services
+JCI,Johnson Controls,stock,NYSE,US,Industrials,Building Products
+JKHY,Jack Henry & Associates,stock,NYSE,US,Financials,Transaction & Payment Processing Services
+JNJ,Johnson & Johnson,stock,NYSE,US,Health Care,Pharmaceuticals
+JPM,JPMorgan Chase,stock,NYSE,US,Financials,Diversified Banks
+KDP,Keurig Dr Pepper,stock,NYSE,US,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
+KEY,KeyCorp,stock,NYSE,US,Financials,Regional Banks
+KEYS,Keysight Technologies,stock,NYSE,US,Information Technology,Electronic Equipment & Instruments
+KHC,Kraft Heinz,stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+KIM,Kimco Realty,stock,NYSE,US,Real Estate,Retail REITs
+KKR,KKR & Co.,stock,NYSE,US,Financials,Asset Management & Custody Banks
+KLAC,KLA Corporation,stock,NYSE,US,Information Technology,Semiconductor Materials & Equipment
+KMB,Kimberly-Clark,stock,NYSE,US,Consumer Staples,Household Products
+KMI,Kinder Morgan,stock,NYSE,US,Energy,Oil & Gas Storage & Transportation
+KO,Coca-Cola Company (The),stock,NYSE,US,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
+KR,Kroger,stock,NYSE,US,Consumer Staples,Food Retail
+KVUE,Kenvue,stock,NYSE,US,Consumer Staples,Personal Care Products
+L,Loews Corporation,stock,NYSE,US,Financials,Multi-line Insurance
+LDOS,Leidos,stock,NYSE,US,Industrials,Diversified Support Services
+LEN,Lennar,stock,NYSE,US,Consumer Discretionary,Homebuilding
+LH,Labcorp,stock,NYSE,US,Health Care,Health Care Services
+LHX,L3Harris,stock,NYSE,US,Industrials,Aerospace & Defense
+LII,Lennox International,stock,NYSE,US,Industrials,Building Products
+LIN,Linde plc,stock,NYSE,US,Materials,Industrial Gases
+LLY,Lilly (Eli),stock,NYSE,US,Health Care,Pharmaceuticals
+LMT,Lockheed Martin,stock,NYSE,US,Industrials,Aerospace & Defense
+LNT,Alliant Energy,stock,NYSE,US,Utilities,Electric Utilities
+LOW,Lowe's,stock,NYSE,US,Consumer Discretionary,Home Improvement Retail
+LRCX,Lam Research,stock,NYSE,US,Information Technology,Semiconductor Materials & Equipment
+LULU,Lululemon Athletica,stock,NYSE,US,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
+LUV,Southwest Airlines,stock,NYSE,US,Industrials,Passenger Airlines
+LVS,Las Vegas Sands,stock,NYSE,US,Consumer Discretionary,Casinos & Gaming
+LW,Lamb Weston,stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+LYB,LyondellBasell,stock,NYSE,US,Materials,Specialty Chemicals
+LYV,Live Nation Entertainment,stock,NYSE,US,Communication Services,Movies & Entertainment
+MA,Mastercard,stock,NYSE,US,Financials,Transaction & Payment Processing Services
+MAA,Mid-America Apartment Communities,stock,NYSE,US,Real Estate,Multi-Family Residential REITs
+MAR,Marriott International,stock,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
+MAS,Masco,stock,NYSE,US,Industrials,Building Products
+MCD,McDonald's,stock,NYSE,US,Consumer Discretionary,Restaurants
+MCHP,Microchip Technology,stock,NYSE,US,Information Technology,Semiconductors
+MCK,McKesson Corporation,stock,NYSE,US,Health Care,Health Care Distributors
+MCO,Moody's Corporation,stock,NYSE,US,Financials,Financial Exchanges & Data
+MDLZ,Mondelez International,stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+MDT,Medtronic,stock,NYSE,US,Health Care,Health Care Equipment
+MET,MetLife,stock,NYSE,US,Financials,Life & Health Insurance
+META,Meta Platforms,stock,NYSE,US,Communication Services,Interactive Media & Services
+MGM,MGM Resorts,stock,NYSE,US,Consumer Discretionary,Casinos & Gaming
+MKC,McCormick & Company,stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+MLM,Martin Marietta Materials,stock,NYSE,US,Materials,Construction Materials
+MMM,3M,stock,NYSE,US,Industrials,Industrial Conglomerates
+MNST,Monster Beverage,stock,NYSE,US,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
+MO,Altria,stock,NYSE,US,Consumer Staples,Tobacco
+MOH,Molina Healthcare,stock,NYSE,US,Health Care,Managed Health Care
+MOS,Mosaic Company (The),stock,NYSE,US,Materials,Fertilizers & Agricultural Chemicals
+MPC,Marathon Petroleum,stock,NYSE,US,Energy,Oil & Gas Refining & Marketing
+MPWR,Monolithic Power Systems,stock,NYSE,US,Information Technology,Semiconductors
+MRK,Merck & Co.,stock,NYSE,US,Health Care,Pharmaceuticals
+MRNA,Moderna,stock,NYSE,US,Health Care,Biotechnology
+MRSH,Marsh McLennan,stock,NYSE,US,Financials,Insurance Brokers
+MS,Morgan Stanley,stock,NYSE,US,Financials,Investment Banking & Brokerage
+MSCI,MSCI Inc.,stock,NYSE,US,Financials,Financial Exchanges & Data
+MSFT,Microsoft,stock,NYSE,US,Information Technology,Systems Software
+MSI,Motorola Solutions,stock,NYSE,US,Information Technology,Communications Equipment
+MTB,M&T Bank,stock,NYSE,US,Financials,Regional Banks
+MTCH,Match Group,stock,NYSE,US,Communication Services,Interactive Media & Services
+MTD,Mettler Toledo,stock,NYSE,US,Health Care,Life Sciences Tools & Services
+MU,Micron Technology,stock,NYSE,US,Information Technology,Semiconductors
+NCLH,Norwegian Cruise Line Holdings,stock,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
+NDAQ,"Nasdaq, Inc.",stock,NYSE,US,Financials,Financial Exchanges & Data
+NDSN,Nordson Corporation,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+NEE,NextEra Energy,stock,NYSE,US,Utilities,Multi-Utilities
+NEM,Newmont,stock,NYSE,US,Materials,Gold
+NFLX,Netflix,stock,NYSE,US,Communication Services,Movies & Entertainment
+NI,NiSource,stock,NYSE,US,Utilities,Multi-Utilities
+NKE,"Nike, Inc.",stock,NYSE,US,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
+NOC,Northrop Grumman,stock,NYSE,US,Industrials,Aerospace & Defense
+NOW,ServiceNow,stock,NYSE,US,Information Technology,Systems Software
+NRG,NRG Energy,stock,NYSE,US,Utilities,Independent Power Producers & Energy Traders
+NSC,Norfolk Southern,stock,NYSE,US,Industrials,Rail Transportation
+NTAP,NetApp,stock,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals"
+NTRS,Northern Trust,stock,NYSE,US,Financials,Asset Management & Custody Banks
+NUE,Nucor,stock,NYSE,US,Materials,Steel
+NVDA,Nvidia,stock,NYSE,US,Information Technology,Semiconductors
+NVR,"NVR, Inc.",stock,NYSE,US,Consumer Discretionary,Homebuilding
+NWS,News Corp (Class B),stock,NYSE,US,Communication Services,Publishing
+NWSA,News Corp (Class A),stock,NYSE,US,Communication Services,Publishing
+NXPI,NXP Semiconductors,stock,NYSE,US,Information Technology,Semiconductors
+O,Realty Income,stock,NYSE,US,Real Estate,Retail REITs
+ODFL,Old Dominion,stock,NYSE,US,Industrials,Cargo Ground Transportation
+OKE,Oneok,stock,NYSE,US,Energy,Oil & Gas Storage & Transportation
+OMC,Omnicom Group,stock,NYSE,US,Communication Services,Advertising
+ON,ON Semiconductor,stock,NYSE,US,Information Technology,Semiconductors
+ORCL,Oracle Corporation,stock,NYSE,US,Information Technology,Application Software
+ORLY,O’Reilly Automotive,stock,NYSE,US,Consumer Discretionary,Automotive Retail
+OTIS,Otis Worldwide,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+OXY,Occidental Petroleum,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+PANW,Palo Alto Networks,stock,NYSE,US,Information Technology,Systems Software
+PAYC,Paycom,stock,NYSE,US,Industrials,Human Resource & Employment Services
+PAYX,Paychex,stock,NYSE,US,Industrials,Human Resource & Employment Services
+PCAR,Paccar,stock,NYSE,US,Industrials,Construction Machinery & Heavy Transportation Equipment
+PCG,PG&E Corporation,stock,NYSE,US,Utilities,Multi-Utilities
+PEG,Public Service Enterprise Group,stock,NYSE,US,Utilities,Electric Utilities
+PEP,PepsiCo,stock,NYSE,US,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
+PFE,Pfizer,stock,NYSE,US,Health Care,Pharmaceuticals
+PFG,Principal Financial Group,stock,NYSE,US,Financials,Life & Health Insurance
+PG,Procter & Gamble,stock,NYSE,US,Consumer Staples,Personal Care Products
+PGR,Progressive Corporation,stock,NYSE,US,Financials,Property & Casualty Insurance
+PH,Parker Hannifin,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+PHM,PulteGroup,stock,NYSE,US,Consumer Discretionary,Homebuilding
+PKG,Packaging Corporation of America,stock,NYSE,US,Materials,Paper & Plastic Packaging Products & Materials
+PLD,Prologis,stock,NYSE,US,Real Estate,Industrial REITs
+PLTR,Palantir Technologies,stock,NYSE,US,Information Technology,Application Software
+PM,Philip Morris International,stock,NYSE,US,Consumer Staples,Tobacco
+PNC,PNC Financial Services,stock,NYSE,US,Financials,Diversified Banks
+PNR,Pentair,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+PNW,Pinnacle West Capital,stock,NYSE,US,Utilities,Multi-Utilities
+PODD,Insulet Corporation,stock,NYSE,US,Health Care,Health Care Equipment
+POOL,Pool Corporation,stock,NYSE,US,Consumer Discretionary,Distributors
+PPG,PPG Industries,stock,NYSE,US,Materials,Specialty Chemicals
+PPL,PPL Corporation,stock,NYSE,US,Utilities,Electric Utilities
+PRU,Prudential Financial,stock,NYSE,US,Financials,Life & Health Insurance
+PSA,Public Storage,stock,NYSE,US,Real Estate,Self-Storage REITs
+PSKY,Paramount Skydance Corporation,stock,NYSE,US,Communication Services,Movies & Entertainment
+PSX,Phillips 66,stock,NYSE,US,Energy,Oil & Gas Refining & Marketing
+PTC,PTC Inc.,stock,NYSE,US,Information Technology,Application Software
+PWR,Quanta Services,stock,NYSE,US,Industrials,Construction & Engineering
+PYPL,PayPal,stock,NYSE,US,Financials,Transaction & Payment Processing Services
+Q,Qnity Electronics,stock,NYSE,US,Information Technology,Semiconductor Materials & Equipment
+QCOM,Qualcomm,stock,NYSE,US,Information Technology,Semiconductors
+RCL,Royal Caribbean Group,stock,NYSE,US,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
+REG,Regency Centers,stock,NYSE,US,Real Estate,Retail REITs
+REGN,Regeneron Pharmaceuticals,stock,NYSE,US,Health Care,Biotechnology
+RF,Regions Financial Corporation,stock,NYSE,US,Financials,Regional Banks
+RJF,Raymond James Financial,stock,NYSE,US,Financials,Investment Banking & Brokerage
+RL,Ralph Lauren Corporation,stock,NYSE,US,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
+RMD,ResMed,stock,NYSE,US,Health Care,Health Care Equipment
+ROK,Rockwell Automation,stock,NYSE,US,Industrials,Electrical Components & Equipment
+ROL,"Rollins, Inc.",stock,NYSE,US,Industrials,Environmental & Facilities Services
+ROP,Roper Technologies,stock,NYSE,US,Information Technology,Electronic Equipment & Instruments
+ROST,Ross Stores,stock,NYSE,US,Consumer Discretionary,Apparel Retail
+RSG,Republic Services,stock,NYSE,US,Industrials,Environmental & Facilities Services
+RTX,RTX Corporation,stock,NYSE,US,Industrials,Aerospace & Defense
+RVTY,Revvity,stock,NYSE,US,Health Care,Health Care Equipment
+SBAC,SBA Communications,stock,NYSE,US,Real Estate,Telecom Tower REITs
+SBUX,Starbucks,stock,NYSE,US,Consumer Discretionary,Restaurants
+SCHW,Charles Schwab Corporation,stock,NYSE,US,Financials,Investment Banking & Brokerage
+SHW,Sherwin-Williams,stock,NYSE,US,Materials,Specialty Chemicals
+SJM,J.M. Smucker Company (The),stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+SLB,Schlumberger,stock,NYSE,US,Energy,Oil & Gas Equipment & Services
+SMCI,Supermicro,stock,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals"
+SNA,Snap-on,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+SNDK,Sandisk,stock,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals"
+SNPS,Synopsys,stock,NYSE,US,Information Technology,Application Software
+SO,Southern Company,stock,NYSE,US,Utilities,Electric Utilities
+SOLV,Solventum,stock,NYSE,US,Health Care,Health Care Technology
+SPG,Simon Property Group,stock,NYSE,US,Real Estate,Retail REITs
+SPGI,S&P Global,stock,NYSE,US,Financials,Financial Exchanges & Data
+SRE,Sempra,stock,NYSE,US,Utilities,Multi-Utilities
+STE,Steris,stock,NYSE,US,Health Care,Health Care Equipment
+STLD,Steel Dynamics,stock,NYSE,US,Materials,Steel
+STT,State Street Corporation,stock,NYSE,US,Financials,Asset Management & Custody Banks
+STX,Seagate Technology,stock,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals"
+STZ,Constellation Brands,stock,NYSE,US,Consumer Staples,Distillers & Vintners
+SW,Smurfit Westrock,stock,NYSE,US,Materials,Paper & Plastic Packaging Products & Materials
+SWK,Stanley Black & Decker,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+SWKS,Skyworks Solutions,stock,NYSE,US,Information Technology,Semiconductors
+SYF,Synchrony Financial,stock,NYSE,US,Financials,Consumer Finance
+SYK,Stryker Corporation,stock,NYSE,US,Health Care,Health Care Equipment
+SYY,Sysco,stock,NYSE,US,Consumer Staples,Food Distributors
+T,AT&T,stock,NYSE,US,Communication Services,Integrated Telecommunication Services
+TAP,Molson Coors Beverage Company,stock,NYSE,US,Consumer Staples,Brewers
+TDG,TransDigm Group,stock,NYSE,US,Industrials,Aerospace & Defense
+TDY,Teledyne Technologies,stock,NYSE,US,Information Technology,Electronic Equipment & Instruments
+TECH,Bio-Techne,stock,NYSE,US,Health Care,Life Sciences Tools & Services
+TEL,TE Connectivity,stock,NYSE,US,Information Technology,Electronic Manufacturing Services
+TER,Teradyne,stock,NYSE,US,Information Technology,Semiconductor Materials & Equipment
+TFC,Truist Financial,stock,NYSE,US,Financials,Diversified Banks
+TGT,Target Corporation,stock,NYSE,US,Consumer Staples,Consumer Staples Merchandise Retail
+TJX,TJX Companies,stock,NYSE,US,Consumer Discretionary,Apparel Retail
+TKO,TKO Group Holdings,stock,NYSE,US,Communication Services,Movies & Entertainment
+TMO,Thermo Fisher Scientific,stock,NYSE,US,Health Care,Life Sciences Tools & Services
+TMUS,T-Mobile US,stock,NYSE,US,Communication Services,Wireless Telecommunication Services
+TPL,Texas Pacific Land Corporation,stock,NYSE,US,Energy,Oil & Gas Exploration & Production
+TPR,"Tapestry, Inc.",stock,NYSE,US,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
+TRGP,Targa Resources,stock,NYSE,US,Energy,Oil & Gas Storage & Transportation
+TRMB,Trimble Inc.,stock,NYSE,US,Information Technology,Electronic Equipment & Instruments
+TROW,T. Rowe Price,stock,NYSE,US,Financials,Asset Management & Custody Banks
+TRV,Travelers Companies (The),stock,NYSE,US,Financials,Property & Casualty Insurance
+TSCO,Tractor Supply,stock,NYSE,US,Consumer Discretionary,Other Specialty Retail
+TSLA,"Tesla, Inc.",stock,NYSE,US,Consumer Discretionary,Automobile Manufacturers
+TSN,Tyson Foods,stock,NYSE,US,Consumer Staples,Packaged Foods & Meats
+TT,Trane Technologies,stock,NYSE,US,Industrials,Building Products
+TTD,Trade Desk (The),stock,NYSE,US,Communication Services,Advertising
+TTWO,Take-Two Interactive,stock,NYSE,US,Communication Services,Interactive Home Entertainment
+TXN,Texas Instruments,stock,NYSE,US,Information Technology,Semiconductors
+TXT,Textron,stock,NYSE,US,Industrials,Aerospace & Defense
+TYL,Tyler Technologies,stock,NYSE,US,Information Technology,Application Software
+UAL,United Airlines Holdings,stock,NYSE,US,Industrials,Passenger Airlines
+UBER,Uber,stock,NYSE,US,Industrials,Passenger Ground Transportation
+UDR,"UDR, Inc.",stock,NYSE,US,Real Estate,Multi-Family Residential REITs
+UHS,Universal Health Services,stock,NYSE,US,Health Care,Health Care Facilities
+ULTA,Ulta Beauty,stock,NYSE,US,Consumer Discretionary,Other Specialty Retail
+UNH,UnitedHealth Group,stock,NYSE,US,Health Care,Managed Health Care
+UNP,Union Pacific Corporation,stock,NYSE,US,Industrials,Rail Transportation
+UPS,United Parcel Service,stock,NYSE,US,Industrials,Air Freight & Logistics
+URI,United Rentals,stock,NYSE,US,Industrials,Trading Companies & Distributors
+USB,U.S. Bancorp,stock,NYSE,US,Financials,Diversified Banks
+V,Visa Inc.,stock,NYSE,US,Financials,Transaction & Payment Processing Services
+VICI,Vici Properties,stock,NYSE,US,Real Estate,Hotel & Resort REITs
+VLO,Valero Energy,stock,NYSE,US,Energy,Oil & Gas Refining & Marketing
+VLTO,Veralto,stock,NYSE,US,Industrials,Environmental & Facilities Services
+VMC,Vulcan Materials Company,stock,NYSE,US,Materials,Construction Materials
+VRSK,Verisk Analytics,stock,NYSE,US,Industrials,Research & Consulting Services
+VRSN,Verisign,stock,NYSE,US,Information Technology,Internet Services & Infrastructure
+VRTX,Vertex Pharmaceuticals,stock,NYSE,US,Health Care,Biotechnology
+VST,Vistra Corp.,stock,NYSE,US,Utilities,Electric Utilities
+VTR,Ventas,stock,NYSE,US,Real Estate,Health Care REITs
+VTRS,Viatris,stock,NYSE,US,Health Care,Pharmaceuticals
+VZ,Verizon,stock,NYSE,US,Communication Services,Integrated Telecommunication Services
+WAB,Wabtec,stock,NYSE,US,Industrials,Construction Machinery & Heavy Transportation Equipment
+WAT,Waters Corporation,stock,NYSE,US,Health Care,Life Sciences Tools & Services
+WBD,Warner Bros. Discovery,stock,NYSE,US,Communication Services,Broadcasting
+WDAY,"Workday, Inc.",stock,NYSE,US,Information Technology,Application Software
+WDC,Western Digital,stock,NYSE,US,Information Technology,"Technology Hardware, Storage & Peripherals"
+WEC,WEC Energy Group,stock,NYSE,US,Utilities,Electric Utilities
+WELL,Welltower,stock,NYSE,US,Real Estate,Health Care REITs
+WFC,Wells Fargo,stock,NYSE,US,Financials,Diversified Banks
+WM,Waste Management,stock,NYSE,US,Industrials,Environmental & Facilities Services
+WMB,Williams Companies,stock,NYSE,US,Energy,Oil & Gas Storage & Transportation
+WMT,Walmart,stock,NYSE,US,Consumer Staples,Consumer Staples Merchandise Retail
+WRB,W. R. Berkley Corporation,stock,NYSE,US,Financials,Property & Casualty Insurance
+WSM,"Williams-Sonoma, Inc.",stock,NYSE,US,Consumer Discretionary,Homefurnishing Retail
+WST,West Pharmaceutical Services,stock,NYSE,US,Health Care,Health Care Supplies
+WTW,Willis Towers Watson,stock,NYSE,US,Financials,Insurance Brokers
+WY,Weyerhaeuser,stock,NYSE,US,Real Estate,Timber REITs
+WYNN,Wynn Resorts,stock,NYSE,US,Consumer Discretionary,Casinos & Gaming
+XEL,Xcel Energy,stock,NYSE,US,Utilities,Multi-Utilities
+XOM,ExxonMobil,stock,NYSE,US,Energy,Integrated Oil & Gas
+XYL,Xylem Inc.,stock,NYSE,US,Industrials,Industrial Machinery & Supplies & Components
+XYZ,"Block, Inc.",stock,NYSE,US,Financials,Transaction & Payment Processing Services
+YUM,Yum! Brands,stock,NYSE,US,Consumer Discretionary,Restaurants
+ZBH,Zimmer Biomet,stock,NYSE,US,Health Care,Health Care Equipment
+ZBRA,Zebra Technologies,stock,NYSE,US,Information Technology,Electronic Equipment & Instruments
+ZTS,Zoetis,stock,NYSE,US,Health Care,Pharmaceuticals
