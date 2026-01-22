@@ -1,0 +1,102 @@
+ticker,name,asset_type,exchange,country,sector,industry
+AAPL,Apple Inc.,stock,NASDAQ,US,Technology,Computer Manufacturing
+ABNB,Airbnb,stock,NASDAQ,US,Consumer Discretionary,Diversified Commercial Services
+ADBE,Adobe Inc.,stock,NASDAQ,US,Technology,Computer Software
+ADI,Analog Devices,stock,NASDAQ,US,Technology,Semiconductors
+ADP,Automatic Data Processing,stock,NASDAQ,US,Industrials,Diversified Commercial Services
+ADSK,Autodesk,stock,NASDAQ,US,Technology,Computer Software
+AEP,American Electric Power,stock,NASDAQ,US,Utilities,Electric Utilities
+ALNY,Alnylam Pharmaceuticals,stock,NASDAQ,US,Health Care,Biotechnology
+AMAT,Applied Materials,stock,NASDAQ,US,Technology,Semiconductors
+AMD,Advanced Micro Devices,stock,NASDAQ,US,Technology,Semiconductors
+AMGN,Amgen,stock,NASDAQ,US,Health Care,Biotechnology
+AMZN,Amazon,stock,NASDAQ,US,Consumer Discretionary,Catalog/Specialty Distribution
+APP,AppLovin,stock,NASDAQ,US,Technology,Computer Software
+ARM,Arm Holdings,stock,NASDAQ,US,Technology,Semiconductors
+ASML,ASML Holding,stock,NASDAQ,US,Technology,Industrial Machinery
+AVGO,Broadcom,stock,NASDAQ,US,Technology,Semiconductors
+AXON,Axon Enterprise,stock,NASDAQ,US,Industrials,Ordnance & Accessories
+BKNG,Booking Holdings,stock,NASDAQ,US,Consumer Discretionary,Transportation Services
+BKR,Baker Hughes,stock,NASDAQ,US,Energy,Oil Equipment & Services
+CCEP,Coca-Cola Europacific Partners,stock,NASDAQ,US,Consumer Staples,Soft Drinks
+CDNS,Cadence Design Systems,stock,NASDAQ,US,Technology,Computer Software
+CEG,Constellation Energy,stock,NASDAQ,US,Utilities,Electric Utilities
+CHTR,Charter Communications,stock,NASDAQ,US,Telecommunications,Cable & Other Pay Television Services
+CMCSA,Comcast,stock,NASDAQ,US,Telecommunications,Cable & Other Pay Television Services
+COST,Costco,stock,NASDAQ,US,Consumer Discretionary,Department/Specialty Retail Stores
+CPRT,Copart,stock,NASDAQ,US,Consumer Discretionary,Retail
+CRWD,CrowdStrike,stock,NASDAQ,US,Technology,Computer Software
+CSCO,Cisco,stock,NASDAQ,US,Telecommunications,Computer Communications Equipment
+CSGP,CoStar Group,stock,NASDAQ,US,Real Estate,Real Estate
+CSX,CSX Corporation,stock,NASDAQ,US,Industrials,Railroads
+CTAS,Cintas,stock,NASDAQ,US,Industrials,Garments & Clothing
+CTSH,Cognizant,stock,NASDAQ,US,Technology,EDP Services
+DASH,DoorDash,stock,NASDAQ,US,Technology,EDP Services
+DDOG,Datadog,stock,NASDAQ,US,Technology,Computer Software
+DXCM,DexCom,stock,NASDAQ,US,Health Care,Medical/Dental Instruments
+EA,Electronic Arts,stock,NASDAQ,US,Consumer Discretionary,Miscellaneous Amusement & Recreation Services
+EXC,Exelon,stock,NASDAQ,US,Utilities,Power Generation
+FANG,Diamondback Energy,stock,NASDAQ,US,Energy,Oil & Gas Production
+FAST,Fastenal,stock,NASDAQ,US,Industrials,Construction & Materials
+FER,Ferrovial,stock,NASDAQ,US,Industrials,"Military, Government, Technical"
+FTNT,Fortinet,stock,NASDAQ,US,Technology,Computer Peripheral Equipment
+GEHC,GE HealthCare,stock,NASDAQ,US,Health Care,Medical Electronics
+GILD,Gilead Sciences,stock,NASDAQ,US,Health Care,Biotechnology
+GOOG,Alphabet Inc. (Class C),stock,NASDAQ,US,Technology,Computer Software
+GOOGL,Alphabet Inc. (Class A),stock,NASDAQ,US,Technology,Computer Software
+HON,Honeywell,stock,NASDAQ,US,Industrials,Aerospace
+IDXX,Idexx Laboratories,stock,NASDAQ,US,Health Care,Biotechnology
+INSM,Insmed Incorporated,stock,NASDAQ,US,Health Care,Biotechnology
+INTC,Intel,stock,NASDAQ,US,Technology,Semiconductors
+INTU,Intuit,stock,NASDAQ,US,Technology,Computer Software
+ISRG,Intuitive Surgical,stock,NASDAQ,US,Health Care,Industrial Specialties
+KDP,Keurig Dr Pepper,stock,NASDAQ,US,Consumer Staples,Soft Drinks
+KHC,Kraft Heinz,stock,NASDAQ,US,Consumer Staples,Packaged Foods
+KLAC,KLA Corporation,stock,NASDAQ,US,Technology,Electronic Components
+LIN,Linde plc,stock,NASDAQ,US,Basic Materials,Major Chemicals
+LRCX,Lam Research,stock,NASDAQ,US,Technology,Industrial Machinery
+MAR,Marriott International,stock,NASDAQ,US,Consumer Discretionary,Hotels/Resorts
+MCHP,Microchip Technology,stock,NASDAQ,US,Technology,Semiconductors
+MDLZ,Mondelez International,stock,NASDAQ,US,Consumer Staples,Packaged Foods
+MELI,Mercado Libre,stock,NASDAQ,US,Consumer Discretionary,Catalog/Specialty Distribution
+META,Meta Platforms,stock,NASDAQ,US,Technology,Computer Software
+MNST,Monster Beverage,stock,NASDAQ,US,Consumer Staples,Soft Drinks
+MPWR,Monolithic Power Systems,stock,NASDAQ,US,Technology,Semiconductors
+MRVL,Marvell Technology,stock,NASDAQ,US,Technology,Semiconductors
+MSFT,Microsoft,stock,NASDAQ,US,Technology,Computer Software
+MSTR,MicroStrategy,stock,NASDAQ,US,Technology,Computer Software
+MU,Micron Technology,stock,NASDAQ,US,Technology,Semiconductors
+NFLX,"Netflix, Inc.",stock,NASDAQ,US,Consumer Discretionary,Consumer Electronics
+NVDA,Nvidia,stock,NASDAQ,US,Technology,Semiconductors
+NXPI,NXP Semiconductors,stock,NASDAQ,US,Technology,Semiconductors
+ODFL,Old Dominion Freight Line,stock,NASDAQ,US,Industrials,Trucking Freight/Courier Services
+ORLY,O'Reilly Automotive,stock,NASDAQ,US,Consumer Discretionary,Auto & Home Supply Stores
+PANW,Palo Alto Networks,stock,NASDAQ,US,Technology,Computer Peripheral Equipment
+PAYX,Paychex,stock,NASDAQ,US,Industrials,Diversified Commercial Services
+PCAR,Paccar,stock,NASDAQ,US,Consumer Discretionary,Motor Vehicles
+PDD,PDD Holdings,stock,NASDAQ,US,Technology,EDP Services
+PEP,PepsiCo,stock,NASDAQ,US,Consumer Staples,Soft Drinks
+PLTR,Palantir Technologies,stock,NASDAQ,US,Technology,Computer Software
+PYPL,PayPal,stock,NASDAQ,US,Industrials,Diversified Commercial Services
+QCOM,Qualcomm,stock,NASDAQ,US,Technology,Broadcasting & Communications Equipment
+REGN,Regeneron Pharmaceuticals,stock,NASDAQ,US,Health Care,Biotechnology
+ROP,Roper Technologies,stock,NASDAQ,US,Technology,Computer Software
+ROST,Ross Stores,stock,NASDAQ,US,Consumer Discretionary,Clothing/Shoe/Accessory Stores
+SBUX,Starbucks,stock,NASDAQ,US,Consumer Discretionary,Restaurants
+SHOP,Shopify,stock,NASDAQ,US,Technology,Computer Software
+SNPS,Synopsys,stock,NASDAQ,US,Technology,Computer Software
+STX,Seagate Technology,stock,NASDAQ,US,Technology,Electronic Components
+TEAM,Atlassian,stock,NASDAQ,US,Technology,Computer Software
+TMUS,T-Mobile US,stock,NASDAQ,US,Telecommunications,Telecommunications Service Providers
+TRI,Thomson Reuters,stock,NASDAQ,US,Technology,Computer Software
+TSLA,"Tesla, Inc.",stock,NASDAQ,US,Consumer Discretionary,Automobiles & Parts
+TTWO,Take-Two Interactive,stock,NASDAQ,US,Consumer Discretionary,Miscellaneous Amusement & Recreation Services
+TXN,Texas Instruments,stock,NASDAQ,US,Technology,Semiconductors
+VRSK,Verisk Analytics,stock,NASDAQ,US,Industrials,Diversified Commercial Services
+VRTX,Vertex Pharmaceuticals,stock,NASDAQ,US,Health Care,Biotechnology
+WBD,Warner Bros. Discovery,stock,NASDAQ,US,Consumer Discretionary,Miscellaneous Amusement & Recreation Services
+WDAY,"Workday, Inc.",stock,NASDAQ,US,Technology,EDP Services
+WDC,Western Digital,stock,NASDAQ,US,Technology,Electronic Components
+WMT,Walmart,stock,NASDAQ,US,Consumer Discretionary,Department/Specialty Retail Stores
+XEL,Xcel Energy,stock,NASDAQ,US,Utilities,Power Generation
+ZS,Zscaler,stock,NASDAQ,US,Technology,EDP Services

@@ -19,6 +19,7 @@ services:
       timeout: 5s
       retries: 5
 
+  # Lambda-style app (for testing Lambda behavior)
   app:
     build:
       context: ..
@@ -31,6 +32,39 @@ services:
         condition: service_healthy
     volumes:
       - ..:/app
+
+  # Development container for full pipeline testing
+  dev:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.dev
+    environment:
+      - DATABASE_URL=postgresql://market_data_user:market_data_password@postgres:5432/market_data
+      - LOG_LEVEL=DEBUG
+      - PYTHONPATH=/app
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ..:/app
+    stdin_open: true
+    tty: true
+
+  # Test runner service
+  test:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.dev
+    environment:
+      - DATABASE_URL=postgresql://market_data_user:market_data_password@postgres:5432/market_data
+      - LOG_LEVEL=DEBUG
+      - PYTHONPATH=/app
+    depends_on:
+      postgres:
+        condition: service_healthy
+    volumes:
+      - ..:/app
+    command: pytest tests/ -v --tb=short
 
 volumes:
   postgres_data:

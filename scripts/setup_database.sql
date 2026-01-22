@@ -1,5 +1,4 @@
-"""Database setup SQL script."""
-
+-- Database setup SQL script.
 -- Run this script in Neon PostgreSQL to set up the database schema
 -- psql "YOUR_NEON_CONNECTION_STRING" -f scripts/setup_database.sql
 

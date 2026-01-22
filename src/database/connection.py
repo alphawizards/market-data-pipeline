@@ -23,7 +23,10 @@ _AsyncSessionLocal = None
 def get_engine():
     global _engine
     if _engine is None:
-        sync_url = settings.database_url.replace("postgresql+asyncpg", "postgresql")
+        # Ensure URL uses sync psycopg2 driver
+        sync_url = settings.database_url
+        if "+asyncpg" in sync_url:
+            sync_url = sync_url.replace("postgresql+asyncpg", "postgresql")
         _engine = create_engine(
             sync_url,
             pool_size=5,
@@ -38,8 +41,12 @@ def get_engine():
 def get_async_engine():
     global _async_engine
     if _async_engine is None:
+        # Ensure URL uses asyncpg driver
+        db_url = settings.database_url
+        if db_url.startswith("postgresql://"):
+            db_url = db_url.replace("postgresql://", "postgresql+asyncpg://", 1)
         _async_engine = create_async_engine(
-            settings.database_url,
+            db_url,
             pool_size=5,
             max_overflow=10,
             pool_pre_ping=True,

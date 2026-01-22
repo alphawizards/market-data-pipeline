@@ -6,7 +6,7 @@ Automated ETL pipeline for collecting daily market data (US + AU stocks, ETFs, c
 
 - **Daily Updates**: Automatic price collection at 4:00 AM UTC
 - **Historical Backfill**: Orchestrated bulk download of all available history
-- **150+ Tickers**: US (NYSE, NASDAQ), Australian (ASX), ETFs, Commodities (expandable)
+- **880+ Tickers**: S&P 500, NASDAQ-100, ASX 300, ETFs, Commodities (expandable via snapshots)
 - **Serverless**: AWS Lambda + EventBridge (free tier covers all usage)
 - **Monitoring**: Structured logging, Gmail alerts, Prometheus metrics
 - **Resilient**: Retry logic, rate limiting, idempotent operations
@@ -126,15 +126,23 @@ market-data-pipeline/
 
 ### Ticker Coverage
 
-| Market | Exchanges | Current Count |
-|--------|-----------|---------------|
-| US Stocks | NYSE, NASDAQ | 78 |
-| AU Stocks | ASX | 32 |
-| ETFs | US + AU | 45 |
-| Commodities | Major contracts | 15 |
-| **Total** | | **170** |
+| Source | Market | Count |
+|--------|--------|-------|
+| S&P 500 | US (NYSE, NASDAQ) | ~503 |
+| NASDAQ-100 | US (NASDAQ) | ~101 |
+| ASX 300 | Australian (ASX) | ~295 |
+| US ETFs | US | 33 |
+| AU ETFs | Australian | 14 |
+| Commodities | Futures | 15 |
+| **Total (deduplicated)** | | **~882** |
 
-**Note**: The ticker list is designed to be easily expandable. Add more tickers to `src/data/ticker_lists/tickers.py` as needed.
+Ticker lists are loaded from committed CSV snapshots (`src/data/ticker_lists/snapshots/`). To regenerate snapshots from live sources:
+
+```bash
+python scripts/generate_ticker_snapshots.py
+```
+
+This fetches current constituents from Wikipedia (S&P 500, NASDAQ-100) and Global X ETF holdings (ASX 300 proxy).
 
 ## Usage
 

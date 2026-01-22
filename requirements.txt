@@ -15,6 +15,7 @@ alembic>=1.13.0
 pandas>=2.1.0
 numpy>=1.26.0
 yfinance>=0.2.0
+openpyxl>=3.1.0  # For parsing Excel files (ticker snapshot generation)
 
 # Async
 aiohttp>=3.9.0
