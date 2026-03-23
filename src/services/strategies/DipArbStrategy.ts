@@ -185,23 +185,27 @@ export class DipArbStrategy extends BaseStrategy {
   private async executeLeg1(tokenId: string, marketId: string, price: number): Promise<void> {
     // Prevent duplicate round creation
     if (this.activeRounds.has(marketId)) return
+    // Insert sentinel BEFORE any await to prevent concurrent Leg 1
+    const sentinel: DipRoundState = {
+      marketId,
+      leg1Executed: false,
+      leg2Executed: false,
+      startTime: Date.now(),
+    }
+    this.activeRounds.set(marketId, sentinel)
 
     try {
       this.logger.info('trade', `DipArb Leg 1: BUY ${SHARES} shares @ $${price.toFixed(4)} [market ${marketId}]`)
 
       const result = await this.tradingService.placeFOK(tokenId, 'BUY', price, SHARES)
 
-      const round: DipRoundState = {
-        marketId,
-        leg1Executed: true,
-        leg2Executed: false,
-        leg1TokenId: tokenId,
-        leg1Price: price,
-        leg1OrderId: result.order_id,
-        startTime: Date.now(),
-        leg1ExecutionTime: Date.now(),
-      }
-      this.activeRounds.set(marketId, round)
+      // Update sentinel with actual fill data
+      sentinel.leg1Executed = true
+      sentinel.leg1TokenId = tokenId
+      sentinel.leg1Price = price
+      sentinel.leg1OrderId = result.order_id
+      sentinel.leg1ExecutionTime = Date.now()
+
       this.tradesExecuted++
       this.lastTradeTime = new Date()
 
@@ -216,12 +220,14 @@ export class DipArbStrategy extends BaseStrategy {
       }, LEG2_TIMEOUT_SECONDS * 1000)
       this.roundTimeouts.set(marketId, timeout)
     } catch (err) {
+      this.activeRounds.delete(marketId) // clean up sentinel
       this.logger.error('trade', `DipArb Leg 1 failed [market ${marketId}]: ${String(err)}`)
     }
   }
 
   private async executeLeg2(round: DipRoundState, tokenId: string, price: number): Promise<void> {
     const { marketId } = round
+    round.leg2Executed = true // sentinel — prevent concurrent Leg 2
 
     try {
       this.logger.info('trade', `DipArb Leg 2: BUY ${SHARES} shares @ $${price.toFixed(4)} [market ${marketId}]`)
@@ -277,6 +283,7 @@ export class DipArbStrategy extends BaseStrategy {
         }
       }
     } catch (err) {
+      round.leg2Executed = false // revert so round can be retried
       this.logger.error('trade', `DipArb Leg 2 failed [market ${marketId}]: ${String(err)}`)
     }
   }

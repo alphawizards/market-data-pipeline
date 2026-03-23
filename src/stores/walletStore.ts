@@ -9,6 +9,7 @@ interface WalletStoreState {
   isConnected: boolean
   chainId: number
   approvals: ApprovalState
+  // Runtime-only: non-serialisable ethers.js objects — excluded from persist
   signer: Signer | null
   provider: JsonRpcProvider | null
 }

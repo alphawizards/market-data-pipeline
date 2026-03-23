@@ -1,15 +1,32 @@
 import { useCallback } from 'react'
+import { useShallow } from 'zustand/react/shallow'
 import { useWalletStore } from '@/stores/walletStore'
 import type { WalletService } from '@/services/wallet/WalletService'
 
 export function useWallet(walletService: WalletService) {
-  const store = useWalletStore()
+  const {
+    address, balance, isConnected, chainId, approvals, signer,
+    setWalletState, setBalance, setApprovals, disconnect: storeDisconnect,
+  } = useWalletStore(
+    useShallow((s) => ({
+      address: s.address,
+      balance: s.balance,
+      isConnected: s.isConnected,
+      chainId: s.chainId,
+      approvals: s.approvals,
+      signer: s.signer,
+      setWalletState: s.setWalletState,
+      setBalance: s.setBalance,
+      setApprovals: s.setApprovals,
+      disconnect: s.disconnect,
+    }))
+  )
 
   const connect = useCallback(async (seedPhrase: string) => {
     const connection = await walletService.connect(seedPhrase)
     const balance = await walletService.getUSDCBalance(connection.address)
     const approvals = await walletService.checkApprovals(connection.address)
-    store.setWalletState({
+    setWalletState({
       address: connection.address,
       balance,
       isConnected: true,
@@ -18,33 +35,33 @@ export function useWallet(walletService: WalletService) {
       signer: connection.signer,
       provider: connection.provider,
     })
-  }, [walletService, store])
+  }, [walletService, setWalletState])
 
   const disconnect = useCallback(async () => {
-    walletService.disconnect()
-    store.disconnect()
-  }, [walletService, store])
+    await walletService.disconnect()
+    storeDisconnect()
+  }, [walletService, storeDisconnect])
 
   const checkApprovals = useCallback(async () => {
-    if (!store.address) return
-    const approvals = await walletService.checkApprovals(store.address)
-    store.setApprovals(approvals)
-  }, [walletService, store])
+    if (!address) return
+    const approvals = await walletService.checkApprovals(address)
+    setApprovals(approvals)
+  }, [walletService, address, setApprovals])
 
   const approveUSDC = useCallback(async () => {
-    if (!store.signer) throw new Error('No signer available')
+    if (!signer) throw new Error('No signer available')
     await walletService.approveUSDC()
-    store.setApprovals({ usdc: true })
-  }, [walletService, store])
+    setApprovals({ usdc: true })
+  }, [walletService, signer, setApprovals])
 
   const approveCTF = useCallback(async () => {
-    if (!store.signer) throw new Error('No signer available')
+    if (!signer) throw new Error('No signer available')
     await walletService.approveCTF()
-    store.setApprovals({ ctf: true })
-  }, [walletService, store])
+    setApprovals({ ctf: true })
+  }, [walletService, signer, setApprovals])
 
   return {
-    ...store,
+    address, balance, isConnected, chainId, approvals, signer,
     connect,
     disconnect,
     checkApprovals,
