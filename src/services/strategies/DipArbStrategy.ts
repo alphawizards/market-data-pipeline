@@ -9,6 +9,7 @@ import type { StrategyStats, DipRoundState, PriceUpdate } from '@/types/api'
 // ── Critical Parameters ──────────────────────────────────────────────
 const SHARES = 25
 const SUM_TARGET = 0.95
+const ORDER_TYPE = 'FOK' as const
 /** How many minutes of markets to subscribe to (active markets window) */
 export const WINDOW_MINUTES = 14
 const LEG2_TIMEOUT_SECONDS = 60
