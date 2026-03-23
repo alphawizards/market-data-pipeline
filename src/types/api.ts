@@ -29,14 +29,7 @@ export interface Position {
   outcomeIndex: number
   tokenId?: string
   entryTime?: Date
-  autoSellSettings?: AutoSellSettings
-}
-
-export interface AutoSellSettings {
-  profitThreshold: number
-  lossThreshold: number
-  oddsMovementThreshold: number
-  maxHoldTime: number
+  autoSellSettings?: AutoSellConfig
 }
 
 // Order for CLOB API
