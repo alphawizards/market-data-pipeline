@@ -1,4 +1,4 @@
-import { createContext, useEffect, useState } from 'react'
+import { createContext, useContext, useEffect, useState } from 'react'
 import { ErrorBoundary } from '@/components/ErrorBoundary'
 import { AppLayout } from '@/components/layout/AppLayout'
 import { WalletConnect } from '@/components/WalletConnect'
@@ -75,6 +75,12 @@ interface Services {
 
 export const ServiceContext = createContext<Services | null>(null)
 
+export function useServices(): Services {
+  const ctx = useContext(ServiceContext)
+  if (!ctx) throw new Error('useServices must be used within App')
+  return ctx
+}
+
 // ── App component ─────────────────────────────────────────────────────────────
 
 export function App() {
@@ -94,6 +100,10 @@ export function App() {
   useEffect(() => {
     strategyManager.registerStrategy(llmStrategy)
     strategyManager.registerStrategy(dipArbStrategy)
+    return () => {
+      strategyManager.unregisterStrategy(llmStrategy.name)
+      strategyManager.unregisterStrategy(dipArbStrategy.name)
+    }
   }, [])
 
   // Poll activity logs and strategy stats every 5 seconds
@@ -107,22 +117,26 @@ export function App() {
   }, [])
 
   async function handleToggleStrategy(strategyName: string) {
-    if (strategyName === llmStrategy.name) {
-      if (llmEnabled) {
-        await strategyManager.disableStrategy(llmStrategy.name)
-        setLlmEnabled(false)
-      } else {
-        await strategyManager.enableStrategy(llmStrategy.name, wallet.balance)
-        setLlmEnabled(true)
+    try {
+      if (strategyName === llmStrategy.name) {
+        if (llmEnabled) {
+          await strategyManager.disableStrategy(llmStrategy.name)
+          setLlmEnabled(false)
+        } else {
+          await strategyManager.enableStrategy(llmStrategy.name, wallet.balance)
+          setLlmEnabled(true)
+        }
+      } else if (strategyName === dipArbStrategy.name) {
+        if (arbEnabled) {
+          await strategyManager.disableStrategy(dipArbStrategy.name)
+          setArbEnabled(false)
+        } else {
+          await strategyManager.enableStrategy(dipArbStrategy.name, wallet.balance)
+          setArbEnabled(true)
+        }
       }
-    } else if (strategyName === dipArbStrategy.name) {
-      if (arbEnabled) {
-        await strategyManager.disableStrategy(dipArbStrategy.name)
-        setArbEnabled(false)
-      } else {
-        await strategyManager.enableStrategy(dipArbStrategy.name, wallet.balance)
-        setArbEnabled(true)
-      }
+    } catch (err) {
+      activityLogger.error('system', `Strategy toggle failed: ${String(err)}`)
     }
   }
 
@@ -130,7 +144,11 @@ export function App() {
     const tokenId = position.tokenId
     if (!tokenId) return
     const price = position.curPrice ?? position.avgPrice
-    await tradingService.placeFOK(tokenId, 'SELL', price, position.size)
+    try {
+      await tradingService.placeFOK(tokenId, 'SELL', price, position.size)
+    } catch (err) {
+      activityLogger.error('trade', `Sell failed: ${String(err)}`)
+    }
   }
 
   return (

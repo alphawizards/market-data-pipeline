@@ -14,6 +14,10 @@ export class StrategyManager {
     this.logger.info('system', `Strategy registered: ${strategy.name}`)
   }
 
+  unregisterStrategy(name: string): void {
+    this.strategies.delete(name)
+  }
+
   async enableStrategy(name: string, capitalUsdc: number): Promise<void> {
     const strategy = this.strategies.get(name)
     if (!strategy) {
