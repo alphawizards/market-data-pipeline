@@ -38,15 +38,16 @@ export class TradingService {
       ? price * (1 + MAX_SLIPPAGE)
       : price * (1 - MAX_SLIPPAGE)
 
+    const flooredSize = Math.floor(adjustedSize)
     const order: Order = {
       token_id: tokenId,
       price: slippageAdjustedPrice,
-      size: Math.floor(adjustedSize), // whole shares
+      size: flooredSize, // whole shares
       side,
       type,
     }
 
-    this.logger.info('trade', `Placing ${type} ${side} order: ${adjustedSize.toFixed(2)} shares @ $${slippageAdjustedPrice.toFixed(4)}`)
+    this.logger.info('trade', `Placing ${type} ${side} order: ${flooredSize} shares @ $${slippageAdjustedPrice.toFixed(4)}`)
 
     const result = await this.clobClient.placeOrder(order)
 

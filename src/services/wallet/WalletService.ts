@@ -91,7 +91,7 @@ export class WalletService {
       this.connection!.signer,
     )
     // conditionId is bytes32, partition is [1, 2] for binary markets, size in USDC units
-    const sizeInUnits = ethers.parseUnits(size.toString(), 6)
+    const sizeInUnits = ethers.parseUnits(size.toFixed(6), 6)
     const tx = await exchange.mergePositions(
       CONTRACT_ADDRESSES.USDC,
       conditionId,

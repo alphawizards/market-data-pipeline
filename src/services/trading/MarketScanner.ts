@@ -83,6 +83,10 @@ export class MarketScanner {
   }
 
   markScanned(marketId: string): void {
+    if (this.scannedMarketIds.size >= 500) {
+      const entries = [...this.scannedMarketIds]
+      this.scannedMarketIds = new Set(entries.slice(250))
+    }
     this.scannedMarketIds.add(marketId)
   }
 

@@ -110,6 +110,7 @@ export interface ActivityItem {
 }
 
 export interface LogEntry {
+  id: number
   timestamp: Date
   level: LogLevel
   category: LogCategory

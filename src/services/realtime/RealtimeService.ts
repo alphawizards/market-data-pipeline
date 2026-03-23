@@ -10,6 +10,7 @@ export class RealtimeService {
   private handlers = new Set<PriceUpdateHandler>()
   private subscribedTokenIds = new Set<string>()
   private isConnected = false
+  private visibilityHandler: (() => void) | null = null
 
   connect(): void {
     this.ws = new ReconnectingWebSocket(WS_URL, [], {
@@ -52,11 +53,10 @@ export class RealtimeService {
     })
 
     // Handle tab visibility — reconnect when tab regains focus
-    document.addEventListener('visibilitychange', () => {
-      if (!document.hidden && !this.isConnected) {
-        this.ws?.reconnect()
-      }
-    })
+    this.visibilityHandler = () => {
+      if (!document.hidden && !this.isConnected) this.ws?.reconnect()
+    }
+    document.addEventListener('visibilitychange', this.visibilityHandler)
   }
 
   subscribeMarket(tokenIds: string[]): void {
@@ -84,6 +84,10 @@ export class RealtimeService {
   }
 
   disconnect(): void {
+    if (this.visibilityHandler) {
+      document.removeEventListener('visibilitychange', this.visibilityHandler)
+      this.visibilityHandler = null
+    }
     this.ws?.close()
     this.ws = null
     this.isConnected = false

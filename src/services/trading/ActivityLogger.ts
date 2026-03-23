@@ -5,13 +5,14 @@ const MAX_LOGS = 1000
 export class ActivityLogger {
   private logs: LogEntry[] = []
   private readonly maxLogs: number
+  private nextId = 0
 
   constructor(maxLogs = MAX_LOGS) {
     this.maxLogs = maxLogs
   }
 
   log(level: LogLevel, category: LogCategory, message: string, data?: unknown): void {
-    const entry: LogEntry = { timestamp: new Date(), level, category, message, data }
+    const entry: LogEntry = { id: this.nextId++, timestamp: new Date(), level, category, message, data }
     this.logs.push(entry)
     if (this.logs.length > this.maxLogs) {
       this.logs.shift()
@@ -34,8 +35,8 @@ export class ActivityLogger {
     return this.logs
       .slice(-limit)
       .reverse()
-      .map((entry, i) => ({
-        id: `log-${Date.now()}-${i}`,
+      .map(entry => ({
+        id: String(entry.id),
         type: entry.level,
         category: entry.category,
         message: entry.message,
@@ -49,8 +50,8 @@ export class ActivityLogger {
       .filter(l => l.category === category)
       .slice(-limit)
       .reverse()
-      .map((entry, i) => ({
-        id: `log-${Date.now()}-${i}`,
+      .map(entry => ({
+        id: String(entry.id),
         type: entry.level,
         category: entry.category,
         message: entry.message,

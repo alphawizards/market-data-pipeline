@@ -16,6 +16,7 @@ const MAX_CAPITAL_EXPOSURE = 0.25
 export class AutoTradingEngine {
   private scanTimer: ReturnType<typeof setInterval> | null = null
   private isRunning = false
+  private isCycleRunning = false
   private totalCapital = 0
 
   constructor(
@@ -49,6 +50,8 @@ export class AutoTradingEngine {
   }
 
   async executeCycle(): Promise<void> {
+    if (this.isCycleRunning) return
+    this.isCycleRunning = true
     try {
       this.logger.info('market', 'Starting market scan cycle...')
 
@@ -78,14 +81,16 @@ export class AutoTradingEngine {
 
       for (const market of topMarkets) {
         this.scanner.markScanned(market.id)
-        await this.analyzeAndTrade(market, activePositions.length)
+        await this.analyzeAndTrade(market)
       }
     } catch (err) {
       this.logger.error('system', `Scan cycle error: ${String(err)}`)
+    } finally {
+      this.isCycleRunning = false
     }
   }
 
-  private async analyzeAndTrade(market: Market, _currentPositionCount: number): Promise<void> {
+  private async analyzeAndTrade(market: Market): Promise<void> {
     try {
       this.logger.info('llm', `Analyzing: "${market.question}"`)
       const prediction = await this.llm.analyzeMarket(market)

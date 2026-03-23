@@ -99,13 +99,17 @@ export class PositionManager {
   startMonitoring(intervalMs = 30_000): void {
     this.stopMonitoring()
     this.monitorInterval = setInterval(async () => {
-      const positions = await this.getActivePositions()
-      for (const position of positions) {
-        if (this.checkAutoSellConditions(position)) {
-          await this.executeSell(position).catch(err => {
-            this.logger.error('trade', `Auto-sell failed: ${String(err)}`)
-          })
+      try {
+        const positions = await this.getActivePositions()
+        for (const position of positions) {
+          if (this.checkAutoSellConditions(position)) {
+            await this.executeSell(position).catch(err => {
+              this.logger.error('trade', `Auto-sell failed: ${String(err)}`)
+            })
+          }
         }
+      } catch (err) {
+        this.logger.error('system', `Position monitoring error: ${String(err)}`)
       }
     }, intervalMs)
   }
