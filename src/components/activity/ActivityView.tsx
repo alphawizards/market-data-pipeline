@@ -26,7 +26,7 @@ export function ActivityView({ logs }: ActivityViewProps) {
   // but only if the user hasn't scrolled down into older entries.
   useEffect(() => {
     const el = listRef.current
-    if (el && el.scrollTop === 0) {
+    if (el && el.scrollTop < 40) {
       el.scrollTop = 0
     }
   }, [logs])
