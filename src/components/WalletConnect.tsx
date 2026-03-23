@@ -22,10 +22,10 @@ export function WalletConnect({ walletService }: WalletConnectProps) {
     setLoading(true)
     try {
       await connect(seedPhrase.trim())
-      setSeedPhrase('')
     } catch (err) {
       setError(err instanceof Error ? err.message : 'CONNECTION FAILED')
     } finally {
+      setSeedPhrase('')
       setLoading(false)
     }
   }

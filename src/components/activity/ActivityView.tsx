@@ -22,12 +22,14 @@ export function ActivityView({ logs }: ActivityViewProps) {
   const [levelFilter, setLevelFilter]       = useState<LogLevel | 'all'>('all')
   const listRef = useRef<HTMLDivElement>(null)
 
-  // Auto-scroll to top when new log entries arrive (newest-first)
+  // Auto-scroll to top when new log entries arrive (newest-first),
+  // but only if the user hasn't scrolled down into older entries.
   useEffect(() => {
-    if (listRef.current) {
-      listRef.current.scrollTop = 0
+    const el = listRef.current
+    if (el && el.scrollTop === 0) {
+      el.scrollTop = 0
     }
-  }, [logs.length])
+  }, [logs])
 
   const filtered = logs.filter((log) => {
     const catMatch   = categoryFilter === 'all' || log.category === categoryFilter

@@ -32,11 +32,11 @@ export function MarketList({ markets, selectedMarketId, onSelectMarket }: Market
           : '--'
 
         return (
-          <div
+          <button
             key={market.id}
             onClick={() => onSelectMarket(market)}
             className={cn(
-              'cursor-pointer px-3 py-2 border-l-2 transition-colors duration-100',
+              'w-full text-left px-3 py-2 border-l-2 transition-colors duration-100',
               isSelected
                 ? 'border-matrix-primary bg-matrix-bg-tertiary'
                 : 'border-transparent hover:bg-matrix-bg-tertiary',
@@ -48,7 +48,7 @@ export function MarketList({ markets, selectedMarketId, onSelectMarket }: Market
             <p className="text-matrix-muted text-xs font-mono mt-0.5">
               YES: {yesOdds}% / NO: {noOdds}% &nbsp;·&nbsp; ${market.liquidity.toLocaleString()}
             </p>
-          </div>
+          </button>
         )
       })}
     </div>

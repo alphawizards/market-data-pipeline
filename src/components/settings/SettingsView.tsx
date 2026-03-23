@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useState, useRef, useEffect } from 'react'
 import { MatrixCard } from '@/components/ui/Card'
 import { MatrixInput } from '@/components/ui/Input'
 import { MatrixButton } from '@/components/ui/Button'
@@ -25,11 +25,19 @@ export function SettingsView({ openRouterKey = '', onSaveApiKey }: SettingsViewP
   const [apiKey, setApiKey]     = useState(openRouterKey)
   const [showKey, setShowKey]   = useState(false)
   const [saved, setSaved]       = useState(false)
+  const saveTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null)
+
+  useEffect(() => {
+    return () => {
+      if (saveTimerRef.current) clearTimeout(saveTimerRef.current)
+    }
+  }, [])
 
   function handleSave() {
     onSaveApiKey?.(apiKey)
+    if (saveTimerRef.current) clearTimeout(saveTimerRef.current)
     setSaved(true)
-    setTimeout(() => setSaved(false), 2000)
+    saveTimerRef.current = setTimeout(() => setSaved(false), 2000)
   }
 
   return (
