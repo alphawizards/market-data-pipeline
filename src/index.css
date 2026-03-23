@@ -1,0 +1,104 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Backgrounds */
+  --matrix-bg-primary: #000000;
+  --matrix-bg-secondary: #0a0a0a;
+  --matrix-bg-tertiary: #111111;
+
+  /* Text */
+  --matrix-text-primary: #00ff00;
+  --matrix-text-secondary: #00cc00;
+  --matrix-text-muted: #666666;
+
+  /* Borders & Accents */
+  --matrix-border-primary: #00ff00;
+  --matrix-border-secondary: #00aa00;
+  --matrix-border-error: #ff0040;
+
+  /* Glows */
+  --matrix-glow-normal: 0 0 10px #00ff00, 0 0 20px rgba(0, 255, 0, 0.4);
+  --matrix-glow-strong: 0 0 15px #00ff00, 0 0 30px rgba(0, 255, 0, 0.5);
+
+  /* Status */
+  --matrix-success: #00ff00;
+  --matrix-error: #ff0040;
+  --matrix-warning: #ffff00;
+
+  /* Typography */
+  --matrix-font-family: 'JetBrains Mono', 'Fira Code', Consolas, monospace;
+}
+
+/* Base resets */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--matrix-bg-primary);
+  color: var(--matrix-text-primary);
+  font-family: var(--matrix-font-family);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--matrix-bg-secondary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--matrix-border-secondary);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--matrix-text-primary);
+}
+
+/* Selection */
+::selection {
+  background: rgba(0, 255, 0, 0.3);
+  color: var(--matrix-text-primary);
+}
+
+/* Matrix glow utility */
+@layer utilities {
+  .matrix-glow {
+    box-shadow: var(--matrix-glow-normal);
+  }
+  .matrix-glow-strong {
+    box-shadow: var(--matrix-glow-strong);
+  }
+  .matrix-text-glow {
+    text-shadow: 0 0 10px #00ff00, 0 0 20px rgba(0, 255, 0, 0.4);
+  }
+  .matrix-border-glow {
+    border-color: var(--matrix-border-primary);
+    box-shadow: var(--matrix-glow-normal);
+  }
+}
+
+/* Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
