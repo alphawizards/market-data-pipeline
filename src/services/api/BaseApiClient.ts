@@ -82,6 +82,10 @@ class CircuitBreaker {
   }
 }
 
+// Singleton instances — shared across all API client instances
+const globalRateLimiter = new RateLimiter()
+const globalCircuitBreaker = new CircuitBreaker()
+
 const RETRYABLE_STATUS_CODES = [429, 500, 502, 503, 504]
 
 async function withRetry<T>(
@@ -95,9 +99,21 @@ async function withRetry<T>(
       return await operation()
     } catch (error: unknown) {
       lastError = error
-      const statusCode = (error as { response?: { status?: number } })?.response?.status
+      const response = (error as { response?: { status?: number } })?.response
+      const statusCode = response?.status
       const isRetryable = statusCode !== undefined && RETRYABLE_STATUS_CODES.includes(statusCode)
-      if (!isRetryable || attempt === maxRetries) throw error
+      if (!isRetryable || attempt === maxRetries) {
+        // Wrap in TradingError for consistent error handling
+        if (error instanceof TradingError) throw error
+        const errorType = statusCode === 429 ? ErrorType.API_RATE_LIMIT
+          : statusCode !== undefined ? ErrorType.API_ERROR
+          : ErrorType.NETWORK
+        throw new TradingError(
+          `API call failed: ${statusCode ?? 'network error'}`,
+          errorType,
+          statusCode,
+        )
+      }
       await new Promise<void>(resolve =>
         setTimeout(resolve, initialDelayMs * Math.pow(2, attempt - 1))
       )
@@ -108,8 +124,8 @@ async function withRetry<T>(
 
 export abstract class BaseApiClient {
   protected readonly axios: AxiosInstance
-  protected readonly rateLimiter = new RateLimiter()
-  protected readonly circuitBreaker = new CircuitBreaker()
+  protected readonly rateLimiter = globalRateLimiter
+  protected readonly circuitBreaker = globalCircuitBreaker
   protected readonly cache = new TTLCache<unknown>()
 
   constructor(baseURL: string, timeoutMs = 10_000) {

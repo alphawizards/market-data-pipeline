@@ -1,17 +1,16 @@
 const ALGORITHM = 'AES-GCM'
 const KEY_LENGTH = 256
 const IV_LENGTH = 12
+const SALT_LENGTH = 16
 
-async function deriveKey(password: string): Promise<CryptoKey> {
-  const encoder = new TextEncoder()
+async function deriveKey(password: string, salt: Uint8Array<ArrayBuffer>): Promise<CryptoKey> {
   const keyMaterial = await crypto.subtle.importKey(
     'raw',
-    encoder.encode(password),
+    new TextEncoder().encode(password),
     'PBKDF2',
     false,
     ['deriveKey'],
   )
-  const salt = encoder.encode('polymarket-bot-salt-v1')
   return crypto.subtle.deriveKey(
     { name: 'PBKDF2', salt, iterations: 100_000, hash: 'SHA-256' },
     keyMaterial,
@@ -21,40 +20,35 @@ async function deriveKey(password: string): Promise<CryptoKey> {
   )
 }
 
-async function encrypt(data: string, key: CryptoKey): Promise<string> {
+async function encrypt(data: string, password: string): Promise<string> {
+  const salt = crypto.getRandomValues(new Uint8Array(SALT_LENGTH))
   const iv = crypto.getRandomValues(new Uint8Array(IV_LENGTH))
+  const key = await deriveKey(password, salt)
   const encrypted = await crypto.subtle.encrypt(
     { name: ALGORITHM, iv },
     key,
     new TextEncoder().encode(data),
   )
-  const combined = new Uint8Array(iv.length + encrypted.byteLength)
-  combined.set(iv)
-  combined.set(new Uint8Array(encrypted), iv.length)
+  const combined = new Uint8Array(SALT_LENGTH + IV_LENGTH + encrypted.byteLength)
+  combined.set(salt, 0)
+  combined.set(iv, SALT_LENGTH)
+  combined.set(new Uint8Array(encrypted), SALT_LENGTH + IV_LENGTH)
   return btoa(String.fromCharCode(...combined))
 }
 
-async function decrypt(ciphertext: string, key: CryptoKey): Promise<string> {
+async function decrypt(ciphertext: string, password: string): Promise<string> {
   const combined = Uint8Array.from(atob(ciphertext), c => c.charCodeAt(0))
-  const iv = combined.slice(0, IV_LENGTH)
-  const encrypted = combined.slice(IV_LENGTH)
+  const salt = new Uint8Array(combined.subarray(0, SALT_LENGTH))
+  const iv = new Uint8Array(combined.subarray(SALT_LENGTH, SALT_LENGTH + IV_LENGTH))
+  const encrypted = new Uint8Array(combined.subarray(SALT_LENGTH + IV_LENGTH))
+  const key = await deriveKey(password, salt)
   const decrypted = await crypto.subtle.decrypt({ name: ALGORITHM, iv }, key, encrypted)
   return new TextDecoder().decode(decrypted)
 }
 
 class SecureStorage {
-  private keyCache = new Map<string, CryptoKey>()
-
-  private async getKey(password: string): Promise<CryptoKey> {
-    if (!this.keyCache.has(password)) {
-      this.keyCache.set(password, await deriveKey(password))
-    }
-    return this.keyCache.get(password)!
-  }
-
   async setItem(storageKey: string, value: string, password: string): Promise<void> {
-    const key = await this.getKey(password)
-    const encrypted = await encrypt(value, key)
+    const encrypted = await encrypt(value, password)
     localStorage.setItem(storageKey, encrypted)
   }
 
@@ -62,8 +56,7 @@ class SecureStorage {
     const raw = localStorage.getItem(storageKey)
     if (raw === null) return null
     try {
-      const key = await this.getKey(password)
-      return await decrypt(raw, key)
+      return await decrypt(raw, password)
     } catch {
       return null
     }

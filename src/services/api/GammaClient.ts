@@ -1,5 +1,6 @@
 import { BaseApiClient } from './BaseApiClient'
 import type { Market, MarketScanParams } from '@/types/api'
+import { TradingError, ErrorType } from '@/types/api'
 
 interface GammaMarketsResponse {
   markets: Market[]
@@ -17,7 +18,10 @@ export class GammaClient extends BaseApiClient {
       { active: true, closed: false, limit: 100, ...params },
       30_000, // 30s cache
     )
-    return response.markets ?? (response as unknown as Market[])
+    if (!response.markets) {
+      throw new TradingError('Unexpected Gamma API response shape', ErrorType.API_ERROR)
+    }
+    return response.markets
   }
 
   async getMarket(id: string): Promise<Market> {

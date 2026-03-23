@@ -2,27 +2,28 @@ import { BaseApiClient } from './BaseApiClient'
 import type { Order, OrderResponse } from '@/types/api'
 import { TradingError, ErrorType } from '@/types/api'
 
-export class CLOBClient extends BaseApiClient {
-  private orderCount: { minute: number[]; hour: number[] } = { minute: [], hour: [] }
+// Singleton order rate limit state
+const orderRateState = { minute: [] as number[], hour: [] as number[] }
 
+export class CLOBClient extends BaseApiClient {
   constructor() {
     super('https://clob.polymarket.com')
   }
 
   private checkOrderRateLimits(): void {
     const now = Date.now()
-    this.orderCount.minute = this.orderCount.minute.filter(t => t > now - 60_000)
-    this.orderCount.hour = this.orderCount.hour.filter(t => t > now - 3_600_000)
+    orderRateState.minute = orderRateState.minute.filter(t => t > now - 60_000)
+    orderRateState.hour = orderRateState.hour.filter(t => t > now - 3_600_000)
 
-    if (this.orderCount.minute.length >= 10) {
+    if (orderRateState.minute.length >= 10) {
       throw new TradingError('Order rate limit: 10/minute exceeded', ErrorType.API_RATE_LIMIT)
     }
-    if (this.orderCount.hour.length >= 50) {
+    if (orderRateState.hour.length >= 50) {
       throw new TradingError('Order rate limit: 50/hour exceeded', ErrorType.API_RATE_LIMIT)
     }
 
-    this.orderCount.minute.push(now)
-    this.orderCount.hour.push(now)
+    orderRateState.minute.push(now)
+    orderRateState.hour.push(now)
   }
 
   async placeOrder(order: Order): Promise<OrderResponse> {

@@ -22,6 +22,8 @@ interface OpenRouterResponse {
 const COST_PER_INPUT_TOKEN = 0.000003
 const COST_PER_OUTPUT_TOKEN = 0.000015
 
+const RETRYABLE_LLM_STATUSES = [429, 500, 502, 503, 504]
+
 export class OpenRouterService {
   private readonly apiKey: string
   private readonly model = 'anthropic/claude-3.5-sonnet'
@@ -33,35 +35,47 @@ export class OpenRouterService {
     this.apiKey = apiKey
   }
 
+  private async callWithRetry(messages: OpenRouterMessage[]): Promise<OpenRouterResponse> {
+    let lastError: unknown
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      try {
+        const response = await fetch('https://openrouter.ai/api/v1/chat/completions', {
+          method: 'POST',
+          headers: {
+            Authorization: `Bearer ${this.apiKey}`,
+            'Content-Type': 'application/json',
+            'HTTP-Referer': 'https://polymarket-bot.netlify.app',
+            'X-Title': 'Polymarket LLM Bot',
+          },
+          body: JSON.stringify({
+            model: this.model,
+            messages,
+            temperature: this.temperature,
+            max_tokens: this.maxTokens,
+          }),
+        })
+        if (!response.ok) {
+          if (RETRYABLE_LLM_STATUSES.includes(response.status) && attempt < 3) {
+            await new Promise(r => setTimeout(r, 1000 * attempt))
+            continue
+          }
+          throw new TradingError(`OpenRouter: ${response.status}`, ErrorType.LLM, response.status)
+        }
+        return (await response.json()) as OpenRouterResponse
+      } catch (error) {
+        if (error instanceof TradingError) throw error
+        lastError = error
+        if (attempt < 3) await new Promise(r => setTimeout(r, 1000 * attempt))
+      }
+    }
+    throw lastError
+  }
+
   async analyzeMarket(market: Market): Promise<PredictionResult> {
     const prompt = this.buildPrompt(market)
     const messages: OpenRouterMessage[] = [{ role: 'user', content: prompt }]
 
-    const response = await fetch('https://openrouter.ai/api/v1/chat/completions', {
-      method: 'POST',
-      headers: {
-        Authorization: `Bearer ${this.apiKey}`,
-        'Content-Type': 'application/json',
-        'HTTP-Referer': 'https://polymarket-bot.netlify.app',
-        'X-Title': 'Polymarket LLM Bot',
-      },
-      body: JSON.stringify({
-        model: this.model,
-        messages,
-        temperature: this.temperature,
-        max_tokens: this.maxTokens,
-      }),
-    })
-
-    if (!response.ok) {
-      throw new TradingError(
-        `OpenRouter API error: ${response.status} ${response.statusText}`,
-        ErrorType.LLM,
-        response.status,
-      )
-    }
-
-    const data: OpenRouterResponse = await response.json() as OpenRouterResponse
+    const data = await this.callWithRetry(messages)
     const content = data.choices[0]?.message.content
     if (!content) {
       throw new TradingError('Empty response from LLM', ErrorType.LLM)
@@ -115,7 +129,15 @@ Respond with ONLY valid JSON in this exact format:
       }
 
       const confidence = Math.max(0, Math.min(1, Number(parsed.confidence)))
-      const predictedOutcome = parsed.prediction?.toLowerCase() === 'yes' ? 'yes' : 'no'
+
+      const rawPrediction = parsed.prediction?.toLowerCase()
+      if (rawPrediction !== 'yes' && rawPrediction !== 'no') {
+        throw new TradingError(
+          `LLM returned non-binary prediction: "${parsed.prediction}"`,
+          ErrorType.LLM,
+        )
+      }
+      const predictedOutcome: 'yes' | 'no' = rawPrediction
 
       return {
         predictedOutcome,
@@ -123,7 +145,8 @@ Respond with ONLY valid JSON in this exact format:
         reasoning: parsed.reasoning ?? 'No reasoning provided',
         sources: Array.isArray(parsed.sources) ? parsed.sources : [],
       }
-    } catch {
+    } catch (error) {
+      if (error instanceof TradingError) throw error
       throw new TradingError(
         `Failed to parse LLM response: ${content.slice(0, 100)}`,
         ErrorType.LLM,
