@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { MatrixCard } from '@/components/ui/Card'
 import { MatrixButton } from '@/components/ui/Button'
-import { MatrixInput } from '@/components/ui/Input'
 import { useWallet } from '@/hooks/useWallet'
 import type { WalletService } from '@/services/wallet/WalletService'
 

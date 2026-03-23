@@ -6,7 +6,7 @@ import type { WalletService } from '@/services/wallet/WalletService'
 export function useWallet(walletService: WalletService) {
   const {
     address, balance, isConnected, chainId, approvals, signer,
-    setWalletState, setBalance, setApprovals, disconnect: storeDisconnect,
+    setWalletState, setApprovals, disconnect: storeDisconnect,
   } = useWalletStore(
     useShallow((s) => ({
       address: s.address,
@@ -16,7 +16,6 @@ export function useWallet(walletService: WalletService) {
       approvals: s.approvals,
       signer: s.signer,
       setWalletState: s.setWalletState,
-      setBalance: s.setBalance,
       setApprovals: s.setApprovals,
       disconnect: s.disconnect,
     }))
